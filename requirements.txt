@@ -1,0 +1,6 @@
+Flask
+pandas
+openpyxl
+rapidfuzz
+wikipedia
+gunicorn
